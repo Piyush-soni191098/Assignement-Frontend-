@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+mock-server/node_modules/
+
+# Next.js
+.next/
+out/
+
+# build artifacts
+tsconfig.tsbuildinfo
+
+# env
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
